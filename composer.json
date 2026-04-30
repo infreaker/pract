@@ -1,0 +1,16 @@
+{
+    "$schema": "https://getcomposer.org/schema.json",
+    "name": "seroaim/pract",
+    "authors": [
+        {
+            "name": "Seroaim",
+            "email": "seroaim@example.com"
+        }
+    ],
+    "require": {},
+    "autoload": {
+        "psr-4": {
+            "Photos\\": ""
+        }
+    }
+}
