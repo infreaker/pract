@@ -1,180 +1,161 @@
-@import url('https://fonts.googleapis.com/css2?family=Montserrat&display=swap');
-body {
+body.idk {
+    height: 3000px;
+    background-color: #111;
+    color: white;
     margin: 0;
-    color: #fff;
-    font-family: 'Montserrat', sans-serif;;
-    background: #1d1d1d;
+    font-family: Arial, Helvetica, sans-serif;
 }
-header {
-    display: flex;
-    height: 3rem;
-    align-items: center;
-    justify-content: center;
-    box-shadow: 0 0 5px #fff;
-    position: sticky;
-    top: 0;
-    background: #1d1d1d;
-}
-header a {
-    margin: 0 1rem;
-    color: #fff;
-    text-decoration: none;
-}
-h1 {
-    margin: 1rem;
-}
-#grid {
-    display: grid;
-    grid-template-rows: 1fr 1fr;
-    grid-template-columns: 1fr 1fr;
-    grid-gap: 1rem;
-}
-.photo img {
-    max-width: 100%;
-    max-height: 100%;
-}
-.photo p {
-    text-align: center;
-}
-.mobile_icon {
-    display: none;
-}
-#add_new_photo {
+
+
+.sidebar {
+    background-color: green;
+    color: white;
     position: fixed;
-    z-index: 2;
+    bottom: 0;
+    right: 0;
+    top: 0;
+    width: 100px;
+}
+
+
+.overlay {
+    background-color: rgba(0, 0, 0, 0.8);
+    position: fixed;
+    bottom: 0;
+    right: 0;
+    top: 0;
+    left: 0;
+    display: flex;
     align-items: center;
     justify-content: center;
-    width: 100%;
-    height: 100%;
-    left: 0;
-    top: 0;
-    background: rgba(29, 29, 29, .5);
-    display: none;
 }
-#add_new_photo.open {
-    display: flex;
-}
-#add_new_photo form {
-    width: 80%;
-    border: 2px solid #1d1d1d;
-    background: #fff;
+
+.Modal {
     border-radius: 5px;
-    padding: 1rem;
+    width: 300px;
+    height: 130px;
+    background-color: white;
+    padding-left: 10px;
+    padding-top: 10px;
 }
-#add_new_photo input {
-    padding: .5rem;
-    font-family: 'Montserrat', sans-serif;
-    display: block;
-    margin-bottom: 1rem;
-    width: 100%;
-    box-sizing: border-box;
+
+.ModalTitle {
+    font-weight: bold;
+    color: black;
+    font-size: 24px;
+    margin-bottom: auto;
 }
-#add_new_photo input.error {
-    border-color: red;
+
+.ModalText {
+    color: black;
+    margin-top: 10px;
 }
-#add_new_photo button {
-    font-family: 'Montserrat', sans-serif;
-    padding: .5rem;
-}
-#popup_photo {
-    position: fixed;
-    z-index: 2;
-    align-items: center;
-    justify-content: center;
-    width: 100%;
-    height: 100%;
-    left: 0;
-    top: 0;
-    background: rgba(29, 29, 29, .5);
-    display: none;
-}
-#popup_photo.open {
+
+/* --- Facebook Header (14e) --- */
+.FacebookSideBar {
     display: flex;
+    position: fixed;
+    top: 0;
+    left: 300px;
+    right: 0;
+    height: 100px;
+    align-items: center;
+    justify-content: space-between;
+    padding-left: 100px;
+    padding-right: 30px;
+    background-color: #4267b2;
+}
 
+.Cat {
+    width: 80px;
+    height: 80px;
+    border-radius: 40px;
 }
-#popup_photo img {
-    max-width: 90%;
-    max-height: 90%;
-}
-.form {
-    width: 50%;
-    margin: 3rem auto;
-    
-}
-.form input {
-    padding: .5rem;
-    font-family: 'Montserrat', sans-serif;
-    display: block;
-    margin-bottom: 1rem;
-    width: 100%;
-    box-sizing: border-box;
-}
-.form button {
-    font-family: 'Montserrat', sans-serif;
-    padding: .5rem;
-}
-.form .error {
-    color: red;
-    font-weight: bold;
-}
-.form .success {
-    color: lightgreen;
-    font-weight: bold;
-}
-.photo {
-    color:#fff;
-    text-decoration: none;
-}
-#image img {
-    max-width: 100%;
-    max-height: 80vh;
-    display: block;
-    margin: 1rem auto;
-}
-#image h1, #image p {
-    padding: 0 3rem;
-    box-sizing: border-box;
-    margin: 1rem 0;
-}
-#image p {
-    font-style:italic
-}
-.comments {
-    margin-top: 3rem;
 
-}
-.comments h2 {
-    padding: 0 1rem;
-}
-.comment {
-    border: 2px solid #fff;
-    border-radius: 1rem;
-    padding: 1rem;
-    width:90%;
-    margin: 1rem auto;
-}
-.comments p {
-    padding: 0;
-}
-.comment .author {
+.FacebookSideBarName {
+    font-size: 24px;
     font-weight: bold;
-    
+    margin-left: 10px;
 }
-.comment .text {
-    font-size: 1.25rem;
+
+.FacebookProfile {
+    display: flex;
+    align-items: center;
 }
-.comment .date {
-    font-style: italic;
-    font-size: .9rem;
+
+.FacebookButtons {
+    display: flex;
 }
-.comments .form {
-    width: 90%;
+
+.FacebookSideBarAddFriend {
+    color: white;
+    background-color: rgb(56,114,220);
+    width: 150px;
+    height: 50px;
+    border-radius: 5px;
+    border: none;
+    margin-left: 20px;
 }
-.comments .form textarea {
-    padding: .5rem;
-    font-family: 'Montserrat', sans-serif;
-    display: block;
-    margin-bottom: 1rem;
-    width: 100%;
-    box-sizing: border-box;
+
+.FacebookSideBarMessage {
+    width: 150px;
+    height: 50px;
+    color: black;
+    background-color: rgb(236, 236, 236);
+    border-radius: 5px;
+    border: none;
+    margin-left: 20px;
+}
+
+
+.DiscordSideBar {
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    width: 80px;
+    background-color: rgb(32, 34, 37);
+    padding-top: 20px;
+    padding-left: 10px;
+    padding-right: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.DiscordSideBarChannels {
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    left: 100px;
+    width: 220px;
+    background-color: rgb(49,49,49);
+    padding-left: 20px;
+    padding-top: 20px;
+}
+
+.firstdiv {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 200px;
+    padding-right: 20px;
+    height: 40px;
+}
+
+.InfoTitle {
+    color: white;
+    font-size: 24px;
+}
+
+.PlusSign {
+    color: rgb(170, 170, 170);
+    font-weight: bold;
+    font-size: 36px;
+}
+
+.Channels {
+    color: rgb(170, 170, 170);
+    font-size: 20px;
 }
